@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Reel Commenter",
+  "version": "1.1.0",
+  "description": "Scroll Instagram Reels, open comments, and post varied comments using real trusted clicks.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "debugger"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

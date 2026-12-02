@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bg:#fff; --fg:#1d2226; --muted:#666; --line:#d0d7de; --pink:#e1306c; --red:#c0392b; --soft:#f3f6f8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1f23; --fg:#e8eaed; --muted:#9aa0a6; --line:#3a4046; --soft:#262b30; }
+  }
+  body { width: 270px; margin: 0; padding: 12px; background: var(--bg); color: var(--fg);
+         font: 13px/1.4 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  h1 { font-size: 14px; margin: 0; }
+  .row { display: flex; gap: 8px; }
+  .row > div { flex: 1; }
+  label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 3px; }
+  input[type=number] {
+    width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--bg); color: var(--fg); font-size: 13px; }
+  button { padding: 7px 10px; border-radius: 6px; border: 1px solid var(--line); cursor: pointer;
+           font-size: 12px; background: var(--soft); color: var(--fg); }
+  button.primary { background: var(--pink); color: #fff; border-color: var(--pink); font-weight: 600; }
+  button.danger { color: var(--red); }
+  .btns { display: flex; gap: 8px; margin-top: 10px; }
+  .btns button { flex: 1; }
+  #status { margin-top: 10px; padding: 7px 8px; background: var(--soft); border-radius: 6px; font-size: 11px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <h1>IG Reel Commenter</h1>
+    <button id="openOptions">Options ⚙</button>
+  </div>
+
+  <div class="row">
+    <div>
+      <label for="loopCount">Reels (loop)</label>
+      <input type="number" id="loopCount" value="5" min="1" max="50">
+    </div>
+    <div>
+      <label for="delaySec">Delay (sec)</label>
+      <input type="number" id="delaySec" value="7" min="3" max="60">
+    </div>
+  </div>
+
+  <div class="btns">
+    <button class="primary" id="start">Start</button>
+    <button class="danger" id="stop">Stop</button>
+  </div>
+
+  <div id="status">Ready.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
