@@ -1,8 +1,11 @@
 # Instagram Reel Commenter
 
+![CI](https://github.com/Namanbhatt-01/ig-reel-commenter-extension/actions/workflows/ci.yml/badge.svg)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen)
+![GitHub Release](https://img.shields.io/github/v/release/Namanbhatt-01/ig-reel-commenter-extension)
+![GitHub Stars](https://img.shields.io/github/stars/Namanbhatt-01/ig-reel-commenter-extension?style=social)
 
 A lightweight Manifest V3 Chrome extension that automates scrolling through Instagram Reels, optionally liking posts, and posting varied or caption-matched comments using Chrome's DevTools Protocol (`chrome.debugger`) for trusted input events.
 
@@ -15,7 +18,14 @@ A lightweight Manifest V3 Chrome extension that automates scrolling through Inst
 - **Configurable Pacing**: Set the number of Reels per run (1–50) and base delay between Reels (3–60s, with randomized jitter).
 - **Live Status Pill**: Displays a floating status bar with a **Stop** button directly on the Instagram page.
 
-## Installation (Developer Mode)
+## Installation
+
+### Option 1: Download Release (Recommended)
+1. Download `ig-reel-commenter-v1.1.0.zip` from the [Releases](https://github.com/Namanbhatt-01/ig-reel-commenter-extension/releases) page and unzip it.
+2. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
+3. Enable **Developer mode** (top right), click **Load unpacked**, and select the unzipped folder.
+
+### Option 2: From Source (Developer Mode)
 
 1. Clone or download this repository.
 2. Open `chrome://extensions` in Chrome (or `edge://extensions` / `brave://extensions`).
