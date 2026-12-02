@@ -61,11 +61,14 @@ flowchart LR
 ## Project Structure
 
 ```text
+├── .github/            # Issue & PR templates
+├── icons/              # Extension icons (16x16, 48x48, 128x128)
 ├── manifest.json       # Extension manifest (MV3)
 ├── background.js       # Service worker dispatching chrome.debugger input events
 ├── content.js          # Reel loop, ad/duplicate detection, smart matching, status pill
 ├── popup.html / .js    # Toolbar popup controls & live status
 ├── options.html / .js  # Auto-saving comment pool & smart rule editor
+├── CHANGELOG.md        # Release history
 ├── CONTRIBUTING.md     # Local setup & PR guidelines
 └── LICENSE             # MIT License
 ```
